@@ -21,11 +21,11 @@ export function TodayWeatherAccordion({ weatherBrief, weatherState }: TodayWeath
     <AppSurface
       variant="elevated"
       padding="md"
-      className="overflow-hidden border-primary/15 bg-linear-to-br from-[color-mix(in_oklch,var(--garden-primary)_10%,var(--card))] via-card to-[color-mix(in_oklch,var(--accent)_12%,var(--card))] shadow-[var(--garden-shadow-lifted)]"
+      className="overflow-hidden border-[color-mix(in_oklch,var(--garden-marigold)_35%,var(--garden-border))] bg-linear-to-br from-[color-mix(in_oklch,var(--garden-marigold)_18%,var(--card))] via-card to-[color-mix(in_oklch,var(--garden-water)_8%,var(--card))] shadow-[var(--garden-shadow-lifted)]"
     >
       <details open className="group">
         <summary className="flex cursor-pointer list-none items-start gap-3 rounded-xl outline-none select-none [&::-webkit-details-marker]:hidden">
-          <div className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-[var(--garden-primary-soft)] text-[var(--garden-primary)]">
+          <div className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-[var(--garden-marigold)] text-[var(--garden-loam)] shadow-[0_0_0_4px_oklch(0.8_0.15_75/0.2)]">
             <CloudSun className="size-6" aria-hidden />
           </div>
           <div className="min-w-0 flex-1">
@@ -37,7 +37,7 @@ export function TodayWeatherAccordion({ weatherBrief, weatherState }: TodayWeath
                 </Badge>
               ) : null}
             </div>
-            <p className="mt-1 text-lg font-semibold leading-tight text-[var(--garden-text)]">
+            <p className="font-display mt-1 text-2xl leading-tight text-[var(--garden-text)]">
               {weatherBrief.headline}
             </p>
             <p className="mt-1 text-sm leading-relaxed text-[var(--garden-text-muted)]">{weatherBrief.summary}</p>
