@@ -32,3 +32,7 @@ To learn more, take a look at the following resources:
 - [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
 
 [![Open in Kiro](https://pdgvvgmkdvyeydso.public.blob.vercel-storage.com/open%20in%20kiro.svg?sanitize=true)](https://v0.app/chat/api/kiro/clone/DarlingMarketingandTech/v0-gardening-platform)
+
+## Who can open the live app
+
+The deployed app is locked. Visitors are sent to its short demo on darlingmartech.com; a pass made by the owner opens the full app and is kept in a cookie. The lock is in `app-gate.ts` and `proxy.ts`. Local development is not locked.
